@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri | DNZ Abana Bisiklet</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-ic">
+      <a href="index.html" class="logo"><img src="img/logo.png" alt="DNZ Abana Bisiklet logosu"><span>DNZ Abana Bisiklet</span></a>
+      <button id="menu-btn" aria-label="Menüyü aç/kapat">☰</button>
+      <nav>
+        <ul id="menu"><li><a href="index.html">Ana Sayfa</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="hizmetler.html">Hizmetler</a></li><li><a href="galeri.html" class="active">Galeri</a></li><li><a href="iletisim.html">İletişim</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="kutu">
+      <h1>Galeri</h1>
+      <p>Bir görsele tıklayarak büyütebilirsiniz.</p>
+      <div class="galeri">
+        <a href="img/galeri1.png" class="gal-link"><img src="img/galeri1.png" alt="Dükkanın girişi"></a>
+        <a href="img/galeri2.png" class="gal-link"><img src="img/galeri2.png" alt="Dağ bisikletleri"></a>
+        <a href="img/galeri3.png" class="gal-link"><img src="img/galeri3.png" alt="Çocuk bisikleti"></a>
+        <a href="img/galeri4.png" class="gal-link"><img src="img/galeri4.png" alt="Tamir tezgahı"></a>
+        <a href="img/galeri5.png" class="gal-link"><img src="img/galeri5.png" alt="Aksesuar rafı"></a>
+        <a href="img/galeri6.png" class="gal-link"><img src="img/galeri6.png" alt="Sahilde bisiklet turu"></a>
+      </div>
+    </section>
+
+    <section class="kutu">
+      <h2>Tanıtım videosu</h2>
+      <video controls poster="img/hero.png">
+        <source src="video/tanitim.mp4" type="video/mp4">
+        Tarayıcınız video etiketini desteklemiyor.
+      </video>
+    </section>
+
+    <div id="lightbox" class="gizli"><img id="lightbox-img" src="" alt="Büyütülmüş görsel"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 DNZ Abana Bisiklet - Abana, Kastamonu (ders projesi)</p>
+    <p>Görsel kaynağı: <a href="https://unsplash.com" target="_blank">Unsplash</a></p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
